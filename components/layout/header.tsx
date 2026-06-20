@@ -6,6 +6,7 @@ import { CartTrigger } from "@/components/cart/cart-sheet";
 import { SiteMenu } from "@/components/layout/site-menu";
 import { SearchTrigger } from "@/components/layout/site-search";
 import { FreeShippingBar } from "@/components/cro/free-shipping-bar";
+import { BrandLogo } from "@/components/brand/brand-logo";
 
 const navLinks = [
   { href: "/shop", label: "Shop" },
@@ -35,12 +36,7 @@ export function Header() {
           </nav>
 
           <div className="flex justify-center sm:justify-center">
-            <Link
-              href="/"
-              className="font-display text-lg tracking-tight text-ink no-underline hover:no-underline sm:text-xl md:text-2xl"
-            >
-              Lumière
-            </Link>
+            <BrandLogo linked priority />
           </div>
 
           <div className="flex items-center justify-end gap-0.5 sm:gap-1">

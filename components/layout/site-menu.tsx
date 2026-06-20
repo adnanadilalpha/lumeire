@@ -4,6 +4,7 @@ import Link from "next/link";
 import Image from "next/image";
 import { ArrowUpRight } from "lucide-react";
 import { SearchTrigger } from "@/components/layout/site-search";
+import { BrandLogo } from "@/components/brand/brand-logo";
 import { Button } from "@/components/ui/button";
 import {
   Sheet,
@@ -40,7 +41,7 @@ export function SiteMenu() {
         <SheetTitle className="sr-only">Navigation menu</SheetTitle>
         {/* Header strip */}
         <div className="flex shrink-0 items-center justify-between border-b border-paper/10 bg-ink px-6 py-6">
-          <p className="font-display text-xl text-paper">Lumière</p>
+          <BrandLogo inverted className="h-7" />
           <SheetClose className="rounded-sm p-1 text-paper/60 transition-colors hover:text-paper focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-moss focus-visible:ring-offset-2 focus-visible:ring-offset-ink">
             <span className="font-mono text-xs uppercase tracking-widest">
               Close

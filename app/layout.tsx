@@ -4,6 +4,7 @@ import "./globals.css";
 import { Header } from "@/components/layout/header";
 import { Footer } from "@/components/layout/footer";
 import { CroProvider } from "@/components/cro/cro-provider";
+import { SplashLoader } from "@/components/ui/splash-loader";
 
 const fraunces = Fraunces({
   variable: "--font-fraunces",
@@ -31,6 +32,10 @@ export const metadata: Metadata = {
   },
   description:
     "Skincare with full INCI disclosure and exact ingredient percentages. We show you exactly what's in it, and why.",
+  icons: {
+    icon: [{ url: "/icon.png", type: "image/png" }],
+    apple: [{ url: "/icon.png", type: "image/png" }],
+  },
 };
 
 export default function RootLayout({
@@ -44,6 +49,7 @@ export default function RootLayout({
       className={`${fraunces.variable} ${inter.variable} ${ibmPlexMono.variable} h-full antialiased`}
     >
       <body className="flex min-h-full flex-col overflow-x-hidden">
+        <SplashLoader />
         <Header />
         <main className="flex-1 pb-0">{children}</main>
         <Footer />

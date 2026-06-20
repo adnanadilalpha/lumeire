@@ -1,5 +1,6 @@
 import Image from "next/image";
 import Link from "next/link";
+import { BrandLogo } from "@/components/brand/brand-logo";
 import { modelImages } from "@/lib/home-content";
 
 export function Footer() {
@@ -8,7 +9,7 @@ export function Footer() {
       <div className="page-container py-16 md:py-20">
         <div className="editorial-grid grid gap-0 md:grid-cols-4">
           <div className="border-b border-line bg-paper pb-10 md:col-span-2 md:border-b-0 md:border-r md:pb-0 md:pr-12">
-            <p className="font-display text-3xl">Lumière</p>
+            <BrandLogo className="h-9 sm:h-10" />
             <p className="mt-4 max-w-sm text-sm leading-relaxed text-muted-foreground">
               Every ingredient listed. Every percentage disclosed. Skincare
               transparency, not marketing opacity.
