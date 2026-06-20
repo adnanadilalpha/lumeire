@@ -19,19 +19,26 @@
 
 # production
 /build
+/dist
 
 # misc
 .DS_Store
 *.pem
+Thumbs.db
+Desktop.ini
 
 # debug
 npm-debug.log*
 yarn-debug.log*
 yarn-error.log*
 .pnpm-debug.log*
+*.log
+.cursor/debug-*.log
 
-# env files (can opt-in for committing if needed)
-.env*
+# env files (secrets — never commit)
+.env
+.env.*
+!.env.example
 
 # vercel
 .vercel
@@ -39,3 +46,24 @@ yarn-error.log*
 # typescript
 *.tsbuildinfo
 next-env.d.ts
+
+# turbo / caches
+.turbo
+.swc
+
+# IDE & editor
+.idea/
+.vscode/
+*.swp
+*.swo
+*~
+
+# Cursor / local agent tooling
+.cursor/
+
+# OS & local overrides
+*.local
+
+# Design reference mocks in repo root (not used in the built site)
+/original-*.webp
+/*.webp
